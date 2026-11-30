@@ -44,16 +44,24 @@ Supporting skills:
 - marketing-slices: the slice model, slice IDs and the slice register.
 
 ## Install
-Install all skills with the open Skills CLI (interactive):
+Run the haple.io installer and pick the skills you want (all are selected by default):
+
+```bash
+npx website-marketing-skills
+```
+
+List the skills, install specific ones, or install everything without prompts:
+
+```bash
+npx website-marketing-skills list
+npx website-marketing-skills --skill usp-builder keyword-planning
+npx website-marketing-skills --all
+```
+
+Add `-g` to install for your user instead of the project, `-a claude-code` to target one agent, or `--help` for all options. The installer uses the open [Skills CLI](https://github.com/vercel-labs/skills) under the hood, so you can also use that directly:
 
 ```bash
 npx skills add hapleio/website-marketing-skills
-```
-
-See what is in the pack, or install specific skills:
-
-```bash
-npx skills add hapleio/website-marketing-skills --list
 npx skills add hapleio/website-marketing-skills --skill usp-builder
 ```
 
