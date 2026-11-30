@@ -64,6 +64,7 @@ Before a page is done, list every placeholder and ask the client to fill it with
 If the slice runs Google Ads, create a separate, shorter landing page for paid traffic. Its headline repeats the ad's promise word for word.
 
 ## Output per page
+Save each page to marketing/03-pages/<slice-id>.md; read inputs from marketing/01-usp.md and marketing/02-keyword-plan.md (folder layout: see marketing-slices).
 - Search appearance: meta title, meta description, URL slug, share image brief, H1.
 - Full copy on the seven-section spine, with visual suggestions.
 - Internal link list.

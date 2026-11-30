@@ -72,6 +72,7 @@ Finish: run marketing-reviewer on this slice, record scores and changes in the s
 The session starts where the problem began, never always at usp-builder.
 
 ## Output
+Save each review to marketing/06-reviews/YYYY-MM-DD.md and append decisions to marketing/06-reviews/decision-log.md; read the previous review from there (folder layout: see marketing-slices).
 - Weekly: fixes made and things to watch.
 - Monthly: funnel numbers versus last month, biggest drop-off, decision table (item, decision, evidence, skill to rerun), top three actions, and fix prompts for weak slices.
 - A running decision log.

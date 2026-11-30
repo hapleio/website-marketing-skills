@@ -71,6 +71,7 @@ Score the work and suggest improvements. Never pass or fail; the client decides 
 7. Review routine: a repeatable review that feeds learnings back into keyword-planning?
 
 ## Output
+Read the output being reviewed from marketing/ and save scores to marketing/scores/<that file's name>, for example marketing/scores/01-usp.md, newest review on top (folder layout: see marketing-slices).
 - Table: criterion, score, evidence.
 - Average and recommendation: move on, or fix first.
 - Warnings for any criterion below 5.

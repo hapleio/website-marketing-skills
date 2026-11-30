@@ -73,7 +73,21 @@ Prerequisites: Node 20+ for npx, plus Google Search Console, Analytics and Ads a
 2. Gather real material first: customer reviews, emails, sales notes, your current homepage text, and why lost prospects said no.
 3. Start a session and say: "Run usp-builder for my website." Answer its questions one at a time.
 4. Open a fresh session and say: "Run marketing-reviewer on the USP output." Fix what scores low.
-5. Continue down the run order, one step per session, reviewing after each. Keep the outputs and the slice register as files in the project so later steps can read them.
+5. Continue down the run order, one step per session, reviewing after each.
+
+Every step saves its output in `marketing/` at the project root, and later steps read from there:
+
+```
+marketing/
+  README.md                index of steps done
+  slice-register.md        one row per slice
+  01-usp.md … 05-platform-setup.md
+  03-pages/<slice-id>.md   one file per page
+  06-reviews/              dated reviews and the decision log
+  scores/                  marketing-reviewer scores
+```
+
+These files hold customer quotes, conversion values and ad budgets. If your project repo is public, add `marketing/` to `.gitignore`.
 
 For agents: each skill lists its own inputs, operating rules, steps and output. Read the previous step's output and the slice register before starting, and tag everything with its slice ID.
 

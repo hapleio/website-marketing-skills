@@ -65,6 +65,7 @@ Keep the best 10 to 20 phrases. Explain why the rest were cut.
 Once a slice's landing page exists, offer a small, capped Google Ads test on the top three to five keywords to learn which phrases get clicks and conversions. The founder sets the budget. Do not wait for SEO to be perfect.
 
 ## Output
+Save to marketing/02-keyword-plan.md; read the USP from marketing/01-usp.md (folder layout: see marketing-slices).
 - Keyword-to-page map with slice IDs: page, page type, primary and secondary keywords, intent, score, exists or to build.
 - Rejected keywords with reasons.
 - Facts, assumptions and gaps.

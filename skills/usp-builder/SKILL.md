@@ -52,6 +52,7 @@ Map the answers onto a Value Proposition Canvas. Mark each item as backed by cus
 4. Give a homepage test: headline, subheadline and three proof points.
 
 ## Output
+Save to marketing/01-usp.md (folder layout: see marketing-slices).
 - The chosen USP in one sentence.
 - Evidence table: claim, evidence, confidence.
 - Rejected candidates and why.

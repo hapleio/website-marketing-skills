@@ -48,6 +48,7 @@ Lowercase with underscores, for example lead_magnet_download, pricing_view, form
 - For each stage, the drop-off to investigate first.
 
 ## Output
+Save to marketing/04-conversion-funnel.md; read inputs from the earlier files in marketing/ (folder layout: see marketing-slices).
 - Macro conversion with its rough value.
 - Funnel map: stages, pages, micro conversions.
 - Event list for platform-setup: name, stage, slice ID, trigger, macro or micro.

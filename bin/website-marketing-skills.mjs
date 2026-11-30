@@ -62,6 +62,7 @@ function showOverview(skills) {
     console.log(`  ${dim(n.padEnd(3))}${cyan(s.name.padEnd(20))}${g.time.padEnd(15)}${dim(g.makes)}`)
   }
   console.log(`  Start with ${cyan('usp-builder')}, then one step per session, in order.`)
+  console.log(`  Every step saves its output in ${cyan('./marketing/')}.`)
   console.log()
   for (const s of steps) row(s.step, s)
   for (const s of support) row('+', s)

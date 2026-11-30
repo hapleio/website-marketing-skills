@@ -68,6 +68,7 @@ Set up Search Console, Analytics and Google Ads so the funnel is measured and Ad
 After two to four weeks: Search Console queries versus slices, funnel drop-off in Analytics, Ads search terms (add negatives, note new phrases for keyword-planning), and cost per macro conversion versus its value.
 
 ## Output
+Save to marketing/05-platform-setup.md; read inputs from the earlier files in marketing/ (folder layout: see marketing-slices). Never save passwords, API keys or account recovery codes there.
 - Tested setup checklist.
 - Ads structure: campaigns, ad groups by slice ID, keywords, negatives, landing pages.
 - Issues found and fixes.
