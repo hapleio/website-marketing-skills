@@ -71,6 +71,17 @@ Finish: run marketing-reviewer on this slice, record scores and changes in the s
 
 The session starts where the problem began, never always at usp-builder.
 
+## Schedule the reviews
+At the end of the first review, if marketing/README.md records no schedule yet, offer to schedule the weekly health check and the monthly review. Defaults: weekly on Monday morning, monthly on the first Monday; the founder can change both. Create nothing without the founder's yes.
+
+1. Check data access first. A scheduled run has no open browser, so it can only read Search Console, Analytics and Ads through API or connector access available to the agent. Say plainly which kind of run the founder will get: a full review, or a prepared review that asks the founder to supply the numbers in a session.
+2. Pick the best option available in this agent, in this order:
+   - The agent's own scheduling tool, if it has one (for example, scheduled tasks or routines). Check your own tools and documentation rather than assuming.
+   - The agent's command-line mode run on a timer: cron or launchd on macOS and Linux, Task Scheduler on Windows, or a scheduled GitHub Actions workflow. Use only what the agent documents for non-interactive runs.
+   - A calendar reminder holding the exact prompt to paste into a new session.
+3. Each scheduled run starts with a prompt like: "Run performance-review: the [weekly health check | monthly review] for this site. Read marketing/ first." A scheduled run only writes the review, the decision log and fix prompts. It never changes ads, budgets, bids, tracking or pages; those changes wait for the founder.
+4. Record in marketing/README.md what was scheduled, where it runs, when, and how to turn it off.
+
 ## Output
 Save each review to marketing/06-reviews/YYYY-MM-DD.md and append decisions to marketing/06-reviews/decision-log.md; read the previous review from there (folder layout: see marketing-slices).
 - Weekly: fixes made and things to watch.

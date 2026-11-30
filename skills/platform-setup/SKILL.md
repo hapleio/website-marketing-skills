@@ -65,7 +65,7 @@ Set up Search Console, Analytics and Google Ads so the funnel is measured and Ad
 - Expect Analytics and Ads totals to differ slightly.
 
 ## Step 5: First review
-After two to four weeks: Search Console queries versus slices, funnel drop-off in Analytics, Ads search terms (add negatives, note new phrases for keyword-planning), and cost per macro conversion versus its value.
+After two to four weeks: Search Console queries versus slices, funnel drop-off in Analytics, Ads search terms (add negatives, note new phrases for keyword-planning), and cost per macro conversion versus its value. Run it with performance-review, which then offers to schedule the weekly and monthly reviews.
 
 ## Output
 Save to marketing/05-platform-setup.md; read inputs from the earlier files in marketing/ (folder layout: see marketing-slices). Never save passwords, API keys or account recovery codes there.

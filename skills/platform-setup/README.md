@@ -15,7 +15,7 @@ One platform at a time, each confirmed working before the next.
 2. **Google Analytics (GA4).** Create the property, install the tag (directly or through Google Tag Manager), add a cookie consent banner and connect it, create every event from step 4 with the exact names, mark the macro conversion as a key event, build the funnel report, and link Search Console. Then trigger every event yourself and watch it arrive.
 3. **Google Ads, only after steps 1 and 2 are tested.** Import the macro conversion as the main goal. One campaign per pillar, one ad group per slice named with its slice ID. Phrase and exact match, no broad match at first. Negative keywords from the rejected list plus obviously wrong searches. Each ad group points at its slice's page. Location targeting, your daily cap, and simple bidding until there are enough conversions for automated bidding.
 4. **Conversion checks.** The macro conversion is counted one way only, so it isn't double counted. Consent Mode v2 is on (required in the EEA, UK and Switzerland, good practice elsewhere), enhanced conversions are on, and a test conversion shows up in Ads within 24 to 48 hours, attributed to paid search.
-5. **First review** after two to four weeks: search queries against slices, funnel drop-off, new negative keywords, and cost per conversion against its value.
+5. **First review** after two to four weeks: search queries against slices, funnel drop-off, new negative keywords, and cost per conversion against its value. This runs through [performance-review](../performance-review/README.md), which then offers to schedule the weekly and monthly reviews for you.
 
 ## What to bring
 - Admin access to your website or site builder.

@@ -34,6 +34,14 @@
 ## Fix prompts
 Weak slices are marked Needs fix in the register, and each gets a ready-to-paste prompt for a new session. The prompt carries the slice's page, keywords, ad group, the problem and its evidence, and says which step to start from. A fix starts where the problem began, not always at step 1, and never changes the shared foundation without flagging it. If most slices are weak at once, the problem is probably shared (USP, macro conversion or tracking) and it says so instead.
 
+## Scheduling the reviews
+After the first review, it offers to schedule the weekly check (Monday morning) and the monthly review (first Monday). It asks before creating anything and uses the best option your agent has:
+1. The agent's own scheduler, if it has one. Claude Code, for example, can run prompts on a schedule.
+2. The agent's command-line mode on a timer: cron, Task Scheduler or a scheduled GitHub Actions workflow.
+3. A calendar reminder with the exact prompt to paste.
+
+A scheduled run has no browser open, so it can only pull your Search Console, Analytics and Ads numbers if the agent has API or connector access to them. Without that, the run prepares the review and asks you for the numbers next time you open a session; the skill tells you which you're getting. Scheduled runs only write the review and fix prompts: they never change ads, budgets or pages by themselves. What was scheduled, and how to turn it off, is recorded in `marketing/README.md`.
+
 ## What you get
 - Weekly: fixes made and things to watch.
 - Monthly: funnel numbers against last month, the biggest drop-off, a decision table, the top three actions, and fix prompts for weak slices.
