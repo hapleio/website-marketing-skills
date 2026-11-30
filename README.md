@@ -31,16 +31,20 @@ The skills interview and challenge you. They never invent customer data, search 
 Work is split into a shared foundation (USP, macro conversion, accounts, tracking) and slices. A slice is one keyword cluster with its page, its micro events, its ad group, its performance and its scores. One slice can be added, fixed or dropped without touching the rest. A single slice register file in your project tracks them all.
 
 ## Run order
-1. usp-builder: evidence-backed USP (shared foundation).
-2. keyword-planning: data-backed keyword clusters, each one a slice.
-3. marketing-content: SEO and marketing pages, one slice at a time.
-4. conversion-funnel: macro conversion and micro events.
-5. platform-setup: Search Console, Analytics and Google Ads.
-6. performance-review: weekly health check, monthly review, slice fix prompts.
+| Step | Skill | Rough time | You get |
+| --- | --- | --- | --- |
+| 1 | [usp-builder](skills/usp-builder/README.md) | 1–2 h | One-sentence USP backed by customer evidence |
+| 2 | [keyword-planning](skills/keyword-planning/README.md) | 2–3 h | Keyword-to-page map; each cluster is a slice |
+| 3 | [marketing-content](skills/marketing-content/README.md) | 1–2 h per page | Page copy, meta tags and a list of proof to fill in |
+| 4 | [conversion-funnel](skills/conversion-funnel/README.md) | 30–60 min | One macro conversion and named tracking events |
+| 5 | [platform-setup](skills/platform-setup/README.md) | 2–4 h | Search Console, Analytics and Google Ads, tested |
+| 6 | [performance-review](skills/performance-review/README.md) | 15 min a week | What to keep, drop or fix, per slice |
+| + | [marketing-reviewer](skills/marketing-reviewer/README.md) | 15 min per step | 1–10 scores and the top three fixes |
+| + | [marketing-slices](skills/marketing-slices/README.md) | used by all | The slice register every step updates |
 
-Supporting skills:
-- marketing-reviewer: scores any step 1 to 10 with suggestions. Run it in a fresh session after each step. Average 7 or higher is recommended before moving on.
-- marketing-slices: the slice model, slice IDs and the slice register.
+Times are rough estimates for one site and its first slice. Expect about a day of sessions to get from nothing to live tracking, spread over a few days because some steps wait on you (customer quotes, account access, DNS).
+
+Click a skill name for what it does, what to bring and what you get.
 
 ## Install
 Run the haple.io installer and pick the skills you want (all are selected by default):
