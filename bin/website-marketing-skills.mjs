@@ -18,21 +18,27 @@ const thin = paint('37')
 const cyan = paint('96')
 const dim = paint('2')
 
-// "haple.io" in heavy strokes, "(skills)" in thin strokes. The split column is where "(skills)" starts.
-const LOGO = [
-  '██                      ██              ▀▀             ▄▀        █     ▀ █   █          ▀▄',
-  '██▀▀▀█▄ ▀▀▀▀▀█▄ ██▀▀▀█▄ ██   ▄█▀▀▀█▄    ██ ▄█▀▀▀█▄    █   ▄▀▀▀▀▀ █  ▄▀ █ █   █   ▄▀▀▀▀▀   █',
-  '██   ██ ▄█▀▀▀██ ██   ██ ██   ██▀▀▀▀▀ ▄▄ ██ ██   ██    █    ▀▀▀▀▄ █▀▀▄  █ █   █    ▀▀▀▀▄   █',
-  '▀▀   ▀▀  ▀▀▀▀▀▀ ██▀▀▀▀   ▀▀▀  ▀▀▀▀▀▀ ▀▀ ▀▀  ▀▀▀▀▀     ▀▄  ▀▀▀▀▀  ▀   ▀ ▀  ▀▀  ▀▀ ▀▀▀▀▀   ▄▀',
-  '                ▀▀                                      ▀                               ▀',
+// "haple.io" bright, "(skills)" lighter (it starts at column SPLIT), then "website-marketing" in cyan.
+const TOP = [
+  '▌     ▜     ▘    ▗▘  ▌ ▘▜ ▜   ▝▖',
+  '▛▌▀▌▛▌▐ █▌  ▌▛▌  ▐ ▛▘▙▘▌▐ ▐ ▛▘ ▌',
+  '▌▌█▌▙▌▐▖▙▖▗ ▌▙▌  ▐ ▄▌▛▖▌▐▖▐▖▄▌ ▌',
+  '    ▌            ▝▖           ▗▘',
 ]
-const SPLIT = 55
+const BOTTOM = [
+  '     ▌   ▘▗            ▌   ▗ ▘',
+  '▌▌▌█▌▛▌▛▘▌▜▘█▌▄▖▛▛▌▀▌▛▘▙▘█▌▜▘▌▛▌▛▌',
+  '▚▚▘▙▖▙▌▄▌▌▐▖▙▖  ▌▌▌█▌▌ ▛▖▙▖▐▖▌▌▌▙▌',
+  '                                ▄▌',
+]
+const SPLIT = 16
 
 function showLogo() {
   console.log()
-  for (const line of LOGO) console.log('  ' + bold(line.slice(0, SPLIT)) + thin(line.slice(SPLIT)))
+  for (const line of TOP) console.log('  ' + bold(line.slice(0, SPLIT)) + thin(line.slice(SPLIT)))
+  for (const line of BOTTOM) console.log('  ' + cyan(line))
   console.log()
-  console.log('  ' + cyan('website-marketing') + dim(`  v${VERSION} · untested draft`))
+  console.log('  ' + dim(`v${VERSION} · untested draft`))
   console.log('  From a clear USP to tested, measured marketing pages, one slice at a time.')
   console.log('  ' + dim(`https://github.com/${SOURCE} · MIT · © Haple IO`))
   console.log()
