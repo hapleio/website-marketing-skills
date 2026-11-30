@@ -38,9 +38,37 @@ function showLogo() {
   for (const line of TOP) console.log('  ' + bold(line.slice(0, SPLIT)) + thin(line.slice(SPLIT)))
   for (const line of BOTTOM) console.log('  ' + cyan(line))
   console.log()
-  console.log('  ' + dim(`v${VERSION} · untested draft`))
-  console.log('  From a clear USP to tested, measured marketing pages, one slice at a time.')
-  console.log('  ' + dim(`https://github.com/${SOURCE} · MIT · © Haple IO`))
+  console.log('  ' + dim(`v${VERSION} · untested draft · github.com/${SOURCE}`))
+  console.log()
+}
+
+// One line per skill for the overview. Times are rough estimates for one site or one slice.
+const GUIDE = {
+  'usp-builder': { time: '1–2 h', makes: 'One-sentence USP backed by customer evidence' },
+  'keyword-planning': { time: '2–3 h', makes: 'Keyword-to-page map; each cluster is a slice' },
+  'marketing-content': { time: '1–2 h / page', makes: 'Page copy, meta tags, open proof gaps' },
+  'conversion-funnel': { time: '30–60 min', makes: 'One macro conversion and named tracking events' },
+  'platform-setup': { time: '2–4 h', makes: 'Search Console, Analytics and Ads, tested' },
+  'performance-review': { time: '15 min / week', makes: 'What to keep, drop or fix, per slice' },
+  'marketing-reviewer': { time: '15 min / step', makes: '1–10 scores and the top three fixes' },
+  'marketing-slices': { time: 'used by all', makes: 'The slice register every step updates' },
+}
+
+function showOverview(skills) {
+  const steps = skills.filter((s) => s.step)
+  const support = skills.filter((s) => !s.step)
+  const row = (n, s) => {
+    const g = GUIDE[s.name] ?? { time: '', makes: '' }
+    console.log(`  ${dim(n.padEnd(3))}${cyan(s.name.padEnd(20))}${g.time.padEnd(15)}${dim(g.makes)}`)
+  }
+  console.log(`  Start with ${cyan('usp-builder')}, then one step per session, in order.`)
+  console.log()
+  for (const s of steps) row(s.step, s)
+  for (const s of support) row('+', s)
+  console.log()
+  console.log('  ' + bold('End result:') + ' a site with an evidence-backed USP, pages built to rank and')
+  console.log('  convert, every conversion tracked, Ads bidding only on real sales, and a weekly')
+  console.log('  review that tells you which slice to fix next.')
   console.log()
 }
 
@@ -71,6 +99,7 @@ function parseArgs(argv) {
       else if (arg === '-g' || arg === '--global') opts.global = true
       else if (arg === '--copy') opts.copy = true
       else if (arg === '-l' || arg === '--list') opts.command = 'list'
+      else if (arg === '--full') opts.full = true
       else if (arg === '-h' || arg === '--help') opts.help = true
       else throw new Error(`Unknown option: ${arg}`)
     } else if (list) list.push(arg)
@@ -86,7 +115,8 @@ function showHelp() {
   console.log(`  Usage: npx website-marketing-skills [install|list] [options]
 
   install (default)   Pick skills and install them into this project
-  list                Show the skills in the pack
+  list                Show the steps, time and output of each skill
+                      (add --full for each skill's full description)
 
   Options
     -s, --skill <names>   Install only these skills
@@ -99,7 +129,8 @@ function showHelp() {
 `)
 }
 
-function showList(skills) {
+function showList(skills, full) {
+  if (!full) return showOverview(skills)
   for (const s of skills) {
     console.log('  ' + cyan(s.name) + (s.step ? dim(`  step ${s.step}`) : dim('  supporting')))
     console.log('  ' + dim(s.description))
@@ -183,7 +214,8 @@ async function main(argv) {
   showLogo()
   if (opts.help) return showHelp(), 0
   const skills = bundledSkills()
-  if (opts.command === 'list') return showList(skills), 0
+  if (opts.command === 'list') return showList(skills, opts.full), 0
+  if (!opts.skills.length && !opts.all && !opts.yes) showOverview(skills)
   try {
     return await install(opts, skills)
   } catch (err) {

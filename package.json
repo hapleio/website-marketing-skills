@@ -1,6 +1,6 @@
 {
   "name": "website-marketing-skills",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Branded installer for the haple.io website marketing Agent Skills: USP to tested, measured marketing pages.",
   "type": "module",
   "bin": {
