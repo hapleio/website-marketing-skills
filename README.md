@@ -1,3 +1,15 @@
+```
+║           ║       o        ┌     │   · │ │     ┐
+╠═╗ ╔═╗ ╔═╗ ║ ╔═╗   ╦ ╔═╗    │ ┌─┐ │┌─ ┬ │ │ ┌─┐ │
+║ ║ ╔═╣ ║ ║ ║ ╠═╝   ║ ║ ║    │ └─┐ ├┴┐ │ │ │ └─┐ │
+╩ ╩ ╚═╩ ╠═╝ ╩ ╚═╝ o ╩ ╚═╝    │ └─┘ ┴ ┴ ┴ ┴ ┴ └─┘ │
+        ╩                    └                   ┘
+
+╦ ╦ ╔═╗ ╔╗  ╔═╗ ╦ ╔╦╗ ╔═╗    ╔╦╗ ╔═╗ ╦═╗ ╦╔═ ╔═╗ ╔╦╗ ╦ ╔╗╔ ╔═╗
+║║║ ║╣  ╠╩╗ ╚═╗ ║  ║  ║╣  ══ ║║║ ╠═╣ ╠╦╝ ╠╩╗ ║╣   ║  ║ ║║║ ║ ╦
+╚╩╝ ╚═╝ ╚═╝ ╚═╝ ╩  ╩  ╚═╝    ╩ ╩ ╩ ╩ ╩╚═ ╩ ╩ ╚═╝  ╩  ╩ ╝╚╝ ╚═╝
+```
+
 # Website Marketing Skills (v0.1, untested draft)
 
 By Haple IO. A set of Agent Skills (SKILL.md open standard) that walk a founder from a clear USP to tested, measured marketing pages, organised in modular slices.
@@ -63,6 +75,8 @@ Steps 2, 5 and 6 happen inside Google's web consoles: Keyword Planner, Search Co
 
 - Claude: install the Claude in Chrome extension so Claude works in your own signed-in Chrome.
 - Other agents: use that agent's browser tool or a browser MCP server.
+
+Already bought your domain? The agent is free to configure its DNS for you. Sign in to your registrar or DNS provider in that browser, and the agent adds the records that verify the domain and connect the Google accounts.
 
 You stay in charge of the sensitive parts: sign in yourself, enter billing details yourself, accept Google's terms yourself, and set the Ads budget and daily cap. Every account should be owned by your business account.
 

@@ -17,6 +17,7 @@ Set up Search Console, Analytics and Google Ads so the funnel is measured and Ad
 - From marketing-content: page URLs, including paid landing pages.
 - From conversion-funnel: event list (name, stage, slice ID, trigger, macro or micro) and the macro conversion's value.
 - Admin access to the website or site builder.
+- If the domain is already purchased: access to its registrar or DNS provider.
 
 ## Operating rules
 - One step at a time. Confirm each works before the next.
@@ -25,6 +26,7 @@ Set up Search Console, Analytics and Google Ads so the funnel is measured and Ad
 - Ads bids on the macro conversion only.
 - The founder sets the Ads budget and a hard daily cap.
 - Add a cookie consent banner before tracking runs, following local privacy law (for example POPIA in South Africa, GDPR in Europe).
+- If the founder has already purchased the domain and you have browser access, you are free to configure its DNS yourself to get the accounts connected. The founder signs in to the registrar or DNS provider; you then add the records each platform asks for (for example the Search Console verification TXT record). Add records only: state each record before saving it, and never change or delete an existing record without the founder's say-so.
 - Accounts, tracking, consent and the macro conversion are shared foundation, set up once. Each slice gets its own ad group named with its slice ID.
 
 ## Step 1: Google Search Console
