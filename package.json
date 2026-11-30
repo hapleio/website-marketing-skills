@@ -1,6 +1,6 @@
 {
   "name": "website-marketing-skills",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Branded installer for the haple.io website marketing Agent Skills: USP to tested, measured marketing pages.",
   "type": "module",
   "bin": {
@@ -27,7 +27,17 @@
     "claude-code",
     "marketing",
     "seo",
-    "google-ads"
+    "google-ads",
+    "keyword-research",
+    "landing-page",
+    "conversion-tracking",
+    "google-analytics",
+    "search-console",
+    "founders",
+    "startup-marketing",
+    "ai-agents",
+    "codex",
+    "cursor"
   ],
   "author": "Haple IO",
   "license": "MIT"
