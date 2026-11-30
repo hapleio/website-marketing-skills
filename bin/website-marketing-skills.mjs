@@ -15,10 +15,13 @@ const color = process.stdout.isTTY && !process.env.NO_COLOR
 const paint = (code) => (s) => (color ? `\x1b[${code}m${s}\x1b[0m` : s)
 const bold = paint('1;97')
 const thin = paint('37')
-const cyan = paint('96')
+// Sky blue #38BDF8 as an exact colour, so terminal themes can't remap it (plain cyan shows purple in some).
+// Terminals without 24-bit colour get the closest 256-colour match.
+const truecolor = /truecolor|24bit/i.test(process.env.COLORTERM ?? '')
+const sky = paint(truecolor ? '38;2;56;189;248' : '38;5;75')
 const dim = paint('2')
 
-// "haple.io" bright, "(skills)" lighter (it starts at column SPLIT), then "website-marketing" in cyan.
+// "haple.io" bright, "(skills)" lighter (it starts at column SPLIT), then "website-marketing" in sky blue.
 const TOP = [
   '▌     ▜     ▘    ▗▘  ▌ ▘▜ ▜   ▝▖',
   '▛▌▀▌▛▌▐ █▌  ▌▛▌  ▐ ▛▘▙▘▌▐ ▐ ▛▘ ▌',
@@ -36,7 +39,7 @@ const SPLIT = 16
 function showLogo() {
   console.log()
   for (const line of TOP) console.log('  ' + bold(line.slice(0, SPLIT)) + thin(line.slice(SPLIT)))
-  for (const line of BOTTOM) console.log('  ' + cyan(line))
+  for (const line of BOTTOM) console.log('  ' + sky(line))
   console.log()
   console.log('  ' + dim(`v${VERSION} · untested draft · github.com/${SOURCE}`))
   console.log()
@@ -59,10 +62,10 @@ function showOverview(skills) {
   const support = skills.filter((s) => !s.step)
   const row = (n, s) => {
     const g = GUIDE[s.name] ?? { time: '', makes: '' }
-    console.log(`  ${dim(n.padEnd(3))}${cyan(s.name.padEnd(20))}${g.time.padEnd(15)}${dim(g.makes)}`)
+    console.log(`  ${dim(n.padEnd(3))}${sky(s.name.padEnd(20))}${g.time.padEnd(15)}${dim(g.makes)}`)
   }
-  console.log(`  Start with ${cyan('usp-builder')}, then one step per session, in order.`)
-  console.log(`  Every step saves its output in ${cyan('./marketing/')}.`)
+  console.log(`  Start with ${sky('usp-builder')}, then one step per session, in order.`)
+  console.log(`  Every step saves its output in ${sky('./marketing/')}.`)
   console.log()
   for (const s of steps) row(s.step, s)
   for (const s of support) row('+', s)
@@ -133,7 +136,7 @@ function showHelp() {
 function showList(skills, full) {
   if (!full) return showOverview(skills)
   for (const s of skills) {
-    console.log('  ' + cyan(s.name) + (s.step ? dim(`  step ${s.step}`) : dim('  supporting')))
+    console.log('  ' + sky(s.name) + (s.step ? dim(`  step ${s.step}`) : dim('  supporting')))
     console.log('  ' + dim(s.description))
     console.log()
   }
